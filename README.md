@@ -10,6 +10,7 @@ Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT 
 | News | add a file to `_news/` (copy an existing one) |
 | Publications | `_bibliography/papers.bib` (`selected = {true}` also shows the paper on the home page) |
 | Projects | `_projects/` |
+| Hobbies | `_data/hobbies.yml`; put photos (`.jpg`, `.png`) in `assets/img/photography/` |
 | Blog posts | add `YYYY-MM-DD-title.md` files to `_posts/` |
 | CV: education, experience, awards | `_data/cv.yml` |
 | Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |
@@ -24,7 +25,7 @@ Every push to `main` builds and publishes the site through `.github/workflows/de
 
 ## Moving to a new address
 
-After renaming the GitHub account, rename the repository to `<new-username>.github.io`, then update `url` in `_config.yml`, `github_username` in `_data/socials.yml`, and the GitHub links in `_projects/` and `_bibliography/papers.bib`.
+Update `url` in `_config.yml`, `github_username` in `_data/socials.yml`, and the GitHub links in `_projects/` and `_bibliography/papers.bib`.
 
 ## Local preview
 

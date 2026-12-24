@@ -1,0 +1,23 @@
+# Sections of the hobbies page, shown in this order. Copy a block to add a hobby.
+#   name, icon   heading and its Font Awesome icon (https://fontawesome.com/search?o=r&m=free)
+#   text         a short description (Markdown)
+#   photos       folder whose .jpg/.jpeg/.png files are shown as a gallery
+#   videos       list of YouTube video ids, e.g. [dQw4w9WgXcQ]
+#   link         button to another page: url and label
+
+- name: Photography
+  icon: fa-solid fa-camera
+  text: Photos coming soon.
+  photos: /assets/img/photography/
+
+- name: Piano
+  icon: fa-solid fa-music
+  text: Recordings coming soon.
+  videos: []
+
+- name: Electronics Programming
+  icon: fa-solid fa-microchip
+  text: My modeling, control and software work is on the projects page.
+  link:
+    url: /projects/
+    label: See projects
