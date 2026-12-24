@@ -1,0 +1,13 @@
+# Colors of the venue badges on the publications page (the `abbr` field in papers.bib).
+"TSG":
+  color: "#00629b"
+"EPSR":
+  color: "#b35900"
+"MATCOM":
+  color: "#8a5a00"
+"PES GM":
+  color: "#176e62"
+"ECCE":
+  color: "#5b4b9a"
+"ICCAIS":
+  color: "#6b7280"

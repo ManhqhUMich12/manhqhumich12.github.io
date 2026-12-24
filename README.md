@@ -1,35 +1,36 @@
-# Quang Manh Hoang — Academic Website
+# Quang Manh Hoang: personal website
 
-Personal academic website hosted on **GitHub Pages** at https://manhqhumich12.github.io/.
+Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT License, see `LICENSE`).
 
-## Structure
+## Where to edit
 
-| Page | File |
+| To change | Edit |
 | --- | --- |
-| Home, biography, latest news, and contact | `index.html` |
-| Research and projects | `research.html` |
-| Publications | `publications.html` |
-| Education | `education.html` |
-| Achievements | `achievements.html` |
-| Resume and profile links | `resume.html` |
+| Biography, photo, address | `_pages/about.md`, `assets/img/prof_pic.jpg` |
+| News | add a file to `_news/` (copy an existing one) |
+| Publications | `_bibliography/papers.bib` (`selected = {true}` also shows the paper on the home page) |
+| Projects | `_projects/` |
+| Blog posts | add `YYYY-MM-DD-title.md` files to `_posts/` |
+| CV: education, experience, awards | `_data/cv.yml` |
+| Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |
+| Website address, analytics, site options | `_config.yml` |
+| Colors | end of `assets/css/main.scss` |
 
-The website uses HTML, CSS, and vanilla JavaScript. No npm, compilation, or external theme is necessary.
+Two theme files are overridden locally: `_includes/news.liquid` (dates show month and year only) and `assets/css/main.scss`.
 
-- `styles.css` — Modern Academic visual system, mobile layout, light/dark themes.
-- `script.js` — Theme switching, accessible mobile navigation, year footer, image fallback.
-- `assets/favicon.svg` — Monogram favicon.
-- `.nojekyll` — Serve static assets without Jekyll processing.
+## Publishing
 
-## Editing with ChatGPT
+Every push to `main` builds and publishes the site through `.github/workflows/deploy.yml`. In the repository's **Settings > Pages**, **Source** must be **GitHub Actions**.
 
-You can ask ChatGPT with the connected GitHub app to update the website. ChatGPT will change the relevant HTML/CSS/JS files and commit them to `main`. GitHub Pages deploys new commits automatically when the repository's Pages source is configured. Review the GitHub Actions deployment status after each update.
+## Moving to a new address
 
-The site content is based on the owner's previous academic website and public GitHub research repositories. Please verify publication metadata, affiliations, educational dates, links, and award descriptions before treating the pages as an official academic record.
+After renaming the GitHub account, rename the repository to `<new-username>.github.io`, then update `url` in `_config.yml`, `github_username` in `_data/socials.yml`, and the GitHub links in `_projects/` and `_bibliography/papers.bib`.
 
-## Updating manually
+## Local preview
 
-Edit the relevant HTML page, then commit to `main`. To change the visual design use `styles.css` only. To update the navigation, repeat the changes across six HTML pages. Local preview works by opening `index.html`; hosting via any local static web server is also supported.
+```bash
+bundle install
+bundle exec jekyll serve
+```
 
-## GitHub Pages configuration
-
-Repository: `ManhqhUMich12/manhqhumich12.github.io` · branch: `main` · folder: `/ (root)`.
+Needs Ruby 3.3 and ImageMagick.
