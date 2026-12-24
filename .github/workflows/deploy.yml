@@ -23,7 +23,12 @@ jobs:
         with:
           node-version: "22"
       - name: Install ImageMagick
-        run: sudo apt-get update && sudo apt-get install -y imagemagick
+        # The package mirror is sometimes very slow, so download as little as possible:
+        # skip the optional packages, and refresh the package lists only if the install needs it.
+        run: |
+          install() { sudo apt-get install -y --no-install-recommends imagemagick; }
+          install || { sudo apt-get update && install; }
+          convert -version
       - name: Build
         run: bundle exec jekyll build
         env:
