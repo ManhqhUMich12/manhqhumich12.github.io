@@ -9,8 +9,6 @@ nav_order: 1
 
 Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=gUNAoe0AAAAJ).
 
-{% include bib_search.liquid %}
-
 <div class="publications">
 
 <h2>Journal papers</h2>

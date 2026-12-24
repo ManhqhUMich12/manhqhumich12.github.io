@@ -10,6 +10,7 @@ Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT 
 | News | add a file to `_news/` (copy an existing one) |
 | Publications | `_bibliography/papers.bib` (`selected = {true}` also shows the paper on the home page) |
 | Projects | `_projects/` |
+| Blog posts | add `YYYY-MM-DD-title.md` files to `_posts/` |
 | CV: education, experience, awards | `_data/cv.yml` |
 | Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |
 | Website address, analytics, site options | `_config.yml` |
