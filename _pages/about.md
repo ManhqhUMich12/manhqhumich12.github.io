@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-Quang Manh Hoang is a Ph.D. student in the Department of Electrical and Computer Engineering at the University of Michigan–Dearborn, USA, where his research centers on **dynamic and stability analysis of inverter-dominated power systems, modeling and control of inverter-based resources, and data-driven stability assessment for power systems**.
+Quang Manh Hoang is a Ph.D. student in the Department of Electrical and Computer Engineering at the University of Michigan–Dearborn, USA, where his research centers on **dynamic and stability analysis of inverter-dominated power systems, modeling and control of inverter-based resources, AI Data Center**.
 
 He holds a B.Sc. in Control Engineering and Automation from Hanoi University of Science and Technology, Vietnam, and is a recipient of the **Best Graduate Thesis Award**, the **Excellent Encouraging Study Scholarship**, and the **Future Energy Scholarship**. As a peer reviewer for IEEE ECCE 2025, he contributes to the field's scholarly discourse.
 

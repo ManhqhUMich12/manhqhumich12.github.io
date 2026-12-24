@@ -4,11 +4,11 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Quang
-middle_name: Manh
+middle_name: Manh (Mike)
 last_name: Hoang
 contact_note:
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Quang Manh Hoang, Ph.D. student in Electrical Engineering at the University of Michigan–Dearborn. Research on power system stability, grid-forming inverters and data-driven modeling.
+  Quang Manh Hoang, Ph.D. student in Electrical Engineering at the University of Michigan–Dearborn. Research on power system, grid-forming inverters, AI Data Center, and decentralized stability and control.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
