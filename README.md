@@ -12,6 +12,7 @@ Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT 
 | Projects | `_projects/` |
 | Hobbies | `_data/hobbies.yml`; put photos (`.jpg`, `.png`) in `assets/img/photography/` |
 | CV: education, experience, awards | `_data/cv.yml` |
+| CV PDF, linked at the end of the CV page | `assets/pdf/Quang_Manh_Hoang_CV.pdf` (replace it, keep the name) |
 | Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |
 | Website address, analytics, site options | `_config.yml` |
 | Colors | end of `assets/css/main.scss` |
