@@ -51,5 +51,6 @@ cv:
       - bullet: Grid-forming inverter control
       - bullet: Impedance-based modeling
       - bullet: Learning-based identification
-    Resume:
-      - bullet: An earlier version is on the [previous website](https://sites.google.com/umich.edu/manhhqumich/resume).
+    Full CV:
+      # To update the CV, replace the file and keep its name, so the link stays the same.
+      - bullet: "[Download my CV (PDF)](/assets/pdf/Quang_Manh_Hoang_CV.pdf)"
