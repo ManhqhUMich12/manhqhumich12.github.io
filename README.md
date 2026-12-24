@@ -11,7 +11,6 @@ Built with the [al-folio](https://github.com/alshedivat/al-folio) template (MIT 
 | Publications | `_bibliography/papers.bib` (`selected = {true}` also shows the paper on the home page) |
 | Projects | `_projects/` |
 | Hobbies | `_data/hobbies.yml`; put photos (`.jpg`, `.png`) in `assets/img/photography/` |
-| Blog posts | add `YYYY-MM-DD-title.md` files to `_posts/` |
 | CV: education, experience, awards | `_data/cv.yml` |
 | Email, Google Scholar, GitHub, LinkedIn, ORCID | `_data/socials.yml` |
 | Website address, analytics, site options | `_config.yml` |
