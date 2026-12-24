@@ -1,0 +1,55 @@
+cv:
+  name: Quang Manh Hoang
+  label: Ph.D. Student in Electrical Engineering
+  email: manhhq@umich.edu
+  address:
+    street: ELB-1042, 4901 Evergreen Road
+    city: Dearborn
+    region: MI
+    postalCode: "48128"
+  sections:
+    Education:
+      - institution: University of Michigan–Dearborn
+        location: Dearborn, MI
+        studyType: Ph.D. in Electrical Engineering
+        start_date: 2024-09
+        highlights:
+          - Research in dynamics and stability of inverter-dominated power systems, modeling and control of inverter-based resources, and data-driven methods.
+      - institution: University of Michigan–Dearborn
+        location: Dearborn, MI
+        studyType: Master of Science in Engineering (M.S.E.) in Electrical Engineering
+        date: 2026-05
+        highlights:
+          - Graduated with **High Distinction**.
+      - institution: Hanoi University of Science and Technology
+        location: Hanoi, Vietnam
+        studyType: B.Sc. in Control Engineering and Automation
+        start_date: 2019
+        end_date: 2023
+        highlights:
+          - Undergraduate thesis on grid-forming inverter modeling and active power filter control.
+    Experience:
+      - company: ABB US Corporate Research Center
+        position: Summer Internship Student
+        location: Raleigh, NC
+        date: 2026-05
+        highlights:
+          - DC microgrid control and protection.
+    Awards:
+      - title: CECS Doctoral Student Conference Travel Grant
+        date: 2025
+        awarder: University of Michigan–Dearborn
+        summary: Received in April 2025 for IEEE PES GM and in September 2025 for IEEE ECCE.
+      - title: Best Graduate Thesis Award
+        summary: Recognized for academic performance and undergraduate research.
+      - title: Excellent Encouraging Study Scholarship
+      - title: Future Energy Scholarship
+    Academic Service:
+      - bullet: "**IEEE ECCE 2025**: Peer Reviewer"
+    Research Interests:
+      - bullet: Power-system stability and dynamics
+      - bullet: Grid-forming inverter control
+      - bullet: Impedance-based modeling
+      - bullet: Learning-based identification
+    Resume:
+      - bullet: An earlier version is on the [previous website](https://sites.google.com/umich.edu/manhhqumich/resume).
